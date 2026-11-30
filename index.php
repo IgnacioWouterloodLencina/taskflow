@@ -1,4 +1,4 @@
-<?php require '../config/database.php';
+<?php require 'config/database.php';
 $pageTitle='Tarefas';
 $status=$_GET['status']??'';
 $sql='SELECT * FROM tarefas';
@@ -7,7 +7,7 @@ if($status!==''){
     } 
 $sql.=' ORDER BY prazo';
 $tarefas=$pdo->query($sql)->fetchAll();
-require '../includes/header.php';
+require 'includes/header.php';
 ?>
 
 <div class="head">
