@@ -54,4 +54,4 @@ require 'includes/header.php';
             </table>
         </div>
     </section>
-    <?php require '../includes/footer.php';?>
+    <?php require 'includes/footer.php';?>
